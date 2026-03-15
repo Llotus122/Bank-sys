@@ -1,0 +1,4 @@
+Deposit: b_vasile - 10000000
+Deposit: b_vasile - 300000
+Deposit: b_vasile - 200000
+Deposit: b_vasile - 200000
